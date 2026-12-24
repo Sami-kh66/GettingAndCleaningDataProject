@@ -1,0 +1,6 @@
+# Ignore the large raw data folder (users should download it themselves)
+UCI HAR Dataset/
+*.zip
+.Rhistory
+.RData
+.Rproj.user
